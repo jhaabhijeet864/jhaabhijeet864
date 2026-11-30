@@ -1,22 +1,22 @@
 {
   "username": "jhaabhijeet864",
-  "updated_at": "2026-11-29T15:31:30.270121+00:00",
-  "total_contributions": 3505,
-  "active_days": 290,
+  "updated_at": "2026-11-30T19:10:07.230628+00:00",
+  "total_contributions": 3509,
+  "active_days": 291,
   "avg_per_active_day": 12.1,
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "current_streak": {
-    "length": 230,
+    "length": 231,
     "start": "2026-04-14",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "longest_streak": {
-    "length": 230,
+    "length": 231,
     "start": "2026-04-14",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "best_day": {
     "date": "2026-10-29",
@@ -74,7 +74,7 @@
     },
     {
       "month": "2026-11",
-      "total": 614
+      "total": 618
     }
   ],
   "days": [
@@ -1900,6 +1900,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 2,
       "level": 1
     }
