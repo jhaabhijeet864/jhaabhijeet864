@@ -1,22 +1,22 @@
 {
   "username": "jhaabhijeet864",
-  "updated_at": "2026-12-05T15:36:24.119445+00:00",
-  "total_contributions": 3545,
+  "updated_at": "2026-12-06T15:38:29.587954+00:00",
+  "total_contributions": 3577,
   "active_days": 296,
-  "avg_per_active_day": 12.0,
+  "avg_per_active_day": 12.1,
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
   "current_streak": {
-    "length": 236,
+    "length": 237,
     "start": "2026-04-14",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "longest_streak": {
-    "length": 236,
+    "length": 237,
     "start": "2026-04-14",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "best_day": {
     "date": "2026-10-29",
@@ -24,10 +24,6 @@
     "level": 4
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 2
-    },
     {
       "month": "2025-12",
       "total": 18
@@ -74,49 +70,14 @@
     },
     {
       "month": "2026-11",
-      "total": 619
+      "total": 620
     },
     {
       "month": "2026-12",
-      "total": 35
+      "total": 68
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1794,7 +1755,7 @@
     },
     {
       "date": "2026-11-07",
-      "count": 14,
+      "count": 15,
       "level": 1
     },
     {
@@ -1924,7 +1885,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 21,
+      "count": 20,
       "level": 2
     },
     {
@@ -1934,8 +1895,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 4,
+      "count": 9,
       "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 29,
+      "level": 2
     }
   ]
 }
